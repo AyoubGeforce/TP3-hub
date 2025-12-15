@@ -1,0 +1,353 @@
+/* ========== RESET ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: #000;
+    color: #fff;
+}
+
+/* ========== NAVBAR ========== */
+.navbar {
+    position: fixed;        /* fixe la navbar en haut */
+    top: 0;
+    left: 0;
+    width: 100%;            /* occupe toute la largeur */
+    height: 100px;          /* ajuste selon ton design */
+    background: #111;       /* fond noir constant */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
+    z-index: 1000;          /* toujours au-dessus de l'image */
+}
+
+/* Logo */
+.logo-box {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo-img {
+    height: 100px;  /* ajuste si tu le veux plus gros/petit */
+    display: block;
+}
+
+/* Liens au centre */
+.nav-center {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.nav-center a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 700;
+    font-size: 30px;
+    margin: 0 30px;
+}
+
+.nav-center a:hover {
+    color: #ffc400;
+}
+
+/* Connexion à droite */
+.connexion-link {
+    display: flex;
+    align-items: center;
+}
+}
+
+/* ========== HERO (image d'accueil) ========== */
+.accueil-main {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background: none;   /* IMPORTANT */
+}
+
+.hero-container {
+    position: relative;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background: none;   /* IMPORTANT */
+}
+
+.accueil-image {
+    width: 100vw;
+    height: auto; 
+    display: block;
+}
+
+/* ========== Bouton "Commander maintenant" ========== */
+.btn-commander {
+    position: absolute;
+    left: 7%;        /* position horizontale (ajuste si besoin) */
+    bottom: 14%;     /* position verticale (ajuste si besoin) */
+
+    background: #d54a1d;
+    padding: 25px 35px;
+    border-radius: 4px;
+
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 30px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+}
+
+.btn-commander:hover {
+    background: #ff5e26;
+}
+
+/* ========== BARRE NOIRE DU BAS ========== */
+.bottom-bar {
+    height: 40px;
+    background: #000;
+}
+
+/* Icône de connexion (image personnalisée) */
+.connexion-img {
+    height: 100px;      /* ajuste la taille ici */
+    width: auto;
+}
+
+
+/* ===========================================
+   SECTION À PROPOS – TEXTE SUR L’IMAGE
+   =========================================== */
+   .apropos-section {
+    position: relative;
+    width: 100%;
+    padding-bottom: 40px; /* hauteur de la barre */
+    
+}
+
+.apropos-image {
+    width: 100%;
+    display: block;
+}
+
+.apropos-texte {
+    position: absolute;
+    bottom: 90px;         /* ajuste verticalement */
+    left: 400px;           /* ajuste horizontalement */
+    width: 45%;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* TITRE : beige légèrement plus foncé */
+.apropos-texte h1 {
+    color: #e4d3a2;        /* beige un peu plus foncé */
+    font-size: 50px;       /* taille du titre */
+    font-weight: 700;
+    margin-bottom: 25px;
+    text-shadow: 0 0 8px rgba(0,0,0,0.5);  /* lisibilité */
+}
+
+/* PARAGRAPHES : BLANCS */
+.apropos-texte p {
+    color: #ffffff;        /* texte blanc */
+    font-size: 30px;       /* taille du texte */
+    font-weight: 400;
+    line-height: 1.6;
+    margin-bottom: 50px;
+    text-shadow: 0 0 6px rgba(0,0,0,0.6);
+}
+
+/* ===== CONTACT ===== */
+
+.contact-main {
+    background: #000;
+}
+
+/* conteneur de l'image */
+.contact-section {
+    position: relative;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+/* image de fond */
+.contact-image {
+    width: 100%;
+    display: block;
+}
+
+/* texte centré sur le carton beige */
+.contact-card {
+    position: absolute;
+    left: 50%;
+    bottom: 12%;                 /* ajuste verticalement */
+    transform: translateX(-50%);
+
+    width: 60%;
+    max-width: 900px;
+    text-align: center;
+    color: #000;
+    font: 400 24px/1.5 "Segoe UI", sans-serif;
+}
+
+.contact-card p {
+    margin: 6px 0;
+}
+
+.contact-card strong {
+    font-weight: 700;
+}
+
+
+
+
+
+/* ===========================================
+   PAGE CONNEXION
+   =========================================== */
+   .login-main {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 100px; /* Pour compenser la navbar */
+    background: #000;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    padding: 20px;
+}
+
+.login-title {
+    color: #d89e31; /* Or/Orange */
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.login-icon img {
+    width: 60px; /* Taille du cadenas */
+    margin-bottom: 30px;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.login-form input {
+    background: #fdf5e0; /* Beige clair */
+    border: none;
+    padding: 15px;
+    border-radius: 5px;
+    font-size: 16px;
+    color: #333;
+    font-family: inherit;
+}
+
+.login-form input::placeholder {
+    color: #777;
+}
+
+
+
+.btn-login:hover {
+    background: #d53a22;
+}
+
+.login-footer {
+    margin-top: 20px;
+    display: flex;
+    font-size: 14px;
+}
+
+.login-footer a {
+    color: #d89e31;
+    text-decoration: none;
+}
+
+.login-footer a:hover {
+    text-decoration: underline;
+}
+
+.btn-create-account {
+    border: 1px solid #d89e31;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+/* ===========================================
+   PAGE CRÉE TON BOL
+   =========================================== */
+.builder-main {
+    padding: 120px 50px 50px 50px;
+    background: #000;
+    color: #d89e31; /* Couleur or */
+    text-align: center;
+}
+
+.builder-title {
+    font-size: 48px;
+    margin-bottom: 40px;
+    color: #fcebb6;
+}
+
+
+.step-card h2 span {
+    font-size: 14px;
+    font-weight: normal;
+    color: #fff;
+}
+
+/* Le gros numéro jaune (1, 2, 3...) */
+.step-number {
+    position: absolute;
+    right: 0;
+    bottom: 5px;
+    font-size: 40px
+    font-weight: bold 
+    color: #d89e31 
+    line-height: 0;
+}
+
+.step-card ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.step-card li {
+    color: #e0e0e0;
+    font-size: 16px;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+.step-card li:before {
+    content: "• ";
+    color: #d89e31;
+}
+
+/* La citation au milieu */
+.step-quote {
+    grid-column: 1 / -1; /* Prend toute la largeur */
+    text-align: center;
+    font-style: italic;
+    font-size: 28px;
+    color: #fff;
+    margin: 30px 0;
+    font-family: "Times New Roman", serif;
+}
+
